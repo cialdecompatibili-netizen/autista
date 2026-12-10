@@ -8,7 +8,8 @@ excerpt: "Fixed taxi fares, what changes with a chauffeur service and the questi
 seo_description: "Fixed taxi fares from Fiumicino and Ciampino to central Rome and how a chauffeur service differs: what to ask before you go."
 lang: en
 locale: en
-tr: copia
+tr: tradotto
+tr_hash: hy1lqj
 ---
 
 Anyone landing in Rome asks the same thing: **how much will it cost to get to the centre?** The answer depends on whether you take a taxi or a chauffeur service.

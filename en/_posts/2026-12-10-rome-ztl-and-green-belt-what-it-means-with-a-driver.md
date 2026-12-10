@@ -8,7 +8,8 @@ excerpt: "What Rome's limited traffic zones are and why you do not need to worry
 seo_description: "Rome ZTL Centro Storico and Fascia Verde explained simply: hours, differences and what changes if you travel with a driver."
 lang: en
 locale: en
-tr: copia
+tr: tradotto
+tr_hash: 1oi89zn
 ---
 
 Visitors driving in Rome quickly meet signs, gates and timetables. If you travel with a driver, **the driver deals with the rules**. Still, knowing how it works helps you plan.

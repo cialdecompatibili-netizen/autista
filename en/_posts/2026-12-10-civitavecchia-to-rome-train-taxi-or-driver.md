@@ -8,7 +8,8 @@ excerpt: "Times, costs and weak points of each option for cruise passengers who 
 seo_description: "Civitavecchia to Rome by train, taxi or private driver: times, costs and what to know before you leave the cruise ship."
 lang: en
 locale: en
-tr: copia
+tr: tradotto
+tr_hash: 1484lbh
 ---
 
 Civitavecchia port is about **70 km** from Rome. Cruise passengers have few hours and three realistic options.
