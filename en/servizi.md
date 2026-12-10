@@ -6,8 +6,8 @@ author_profile: false
 ref: servizi
 lang: en
 locale: en
-tr: da_aggiornare
-tr_hash: srsap0
+tr: tradotto
+tr_hash: zkjp3j
 permalink: /en/services/
 ---
 
