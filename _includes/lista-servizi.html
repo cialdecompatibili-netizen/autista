@@ -5,7 +5,7 @@ Immagine: campo `foto` del servizio (nome file in assets/foto/ senza .jpg); se m
 {%- assign sv = site.servizi | where: "lang", "it" | sort: "ordine" -%}
 <style>
 #page-title{display:none}
-.cl{--cl-ink:#14181f;--cl-mute:#5d6673;--cl-line:#e3e6ea;--cl-acc:var(--t-accent,#1f3a5f);max-width:1080px;margin:0 auto;color:var(--cl-ink)}
+.cl{--cl-ink:#14181f;--cl-mute:#5d6673;--cl-line:#e3e6ea;--cl-acc:var(--t-accent,#1f3a5f);max-width:var(--nz-wrap-max,1360px);margin:0 auto;padding:0 var(--nz-wrap-pad,1rem);box-sizing:border-box;color:var(--cl-ink)}
 .cl a{text-decoration:none}
 .cl-head{padding-bottom:1.8rem;border-bottom:1px solid var(--cl-line);margin-bottom:1rem}
 .cl-h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2rem,4.2vw,3rem);font-weight:500;line-height:1.1;margin:0 0 .7rem}
